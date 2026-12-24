@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Seminar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap">
+    <link rel="stylesheet" href="css/beranda.css">
+</head>
+<body>
+    <header class="upgris" id="home">
+        <nav>
+            <div class="logo">Seminar - seminar <span class="biru">Upgris</span></div>
+            <div class="menu">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#Prodi">Seminar</a>
+                <a href="#galeri">Gallery</a>
+                <a href="#kontak">Contact</a>
+                <a href="#pendaftaran" class="pesan">Daftar Sekarang</a>
+            </div>
+        </nav>
+
+        <div class="konten">
+            <p class="label">JELAJAHI BERBAGAI SEMINAR MENARIK DI UPGRIS</p>
+            <h1>Daftar Seminar<br><span class="hijau">Sesuai Bidangmu</span></h1>
+            <p class="deskripsi">
+                Jelajahi Pilihan Seminar Sesuai Minat dan Bidang Kamu Disini!</p>
+            <div class="tombol-grup">
+                <a href="#Prodi" class="tombol utama">Jelajahi Sekarang →</a>
+                <a href="#about" class="tombol">Tentang Kami</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="about">
+        <div class="about-row">
+            <div class="about-text">
+                <p class="sec-label">TENTANG KAMI</p>
+                <h2 class="sec-title">Temukan seminar yang pas untuk bidangmu</h2>
+                <p class="sec-sub">Tempat dimana kamu bisa menemukan berbagai seminar yang kamu butuhkan dan sesuai dengan minat serta jurusan kamu dengan mudah.</p>
+                <div class="tombol-grup">
+                    <a href="#Prodi" class="tombol utama">Lihat seminar →</a>
+                </div>
+            </div>
+            <img src="img/artikel.jpeg" alt="kampus upgris" class="about-foto" onerror="this.style.display='none'">
+        </div>
+
+        <div class="about-stats">
+            <div><b id="stat-seminar">0</b>Seminar Terbaru</div>
+            <div><b>22</b>Program Studi UPGRIS</div>
+            <div><b>500+</b>Peserta</div>
+        </div>
+
+    </section>
+
+    <section id="Prodi" class="section prodi">
+        <p class="sec-label">CARI SEMINAR</p>
+        <h2 class="sec-title">Program Studi</h2>
+        <p class="sec-sub">Pilih fakultas dan program studimu untuk melihat seminar yang akan datang.</p>
+        <label for="fakultas">Fakultas</label>
+        <select id="fakultas"></select>
+
+        <div id="prodi-list" class="chips"></div>
+        <div id="hasil" class="hasil"></div>
+    </section>
+
+    <section id="galeri" class="section">
+        <p class="sec-label">DOKUMENTASI</p>
+        <h2 class="sec-title">Galeri Seminar</h2>
+        <p class="sec-sub">Momen-momen dari seminar yang pernah diadakan di Upgris.</p>
+
+        <div class="galeri-wrap">
+            <button type="button" class="gal-nav gal-prev" aria-label="Poster sebelumnya">&#8249;</button>
+            <div class="galeri-grid" id="galeri-grid" tabindex="0" aria-label="Galeri poster seminar, geser kiri atau kanan">
+            <figure>
+                <img src="img/world.jpg" alt="World food day" onerror="this.style.display='none'">
+                <figcaption>World food day</figcaption>
+            </figure>
+            <figure>
+                <img src="img/elektro.jpeg" alt="Gedung Fakultas Teknik" onerror="this.style.display='none'">
+                <figcaption>Electro Innovate</figcaption>
+            </figure>
+            <figure>
+                <img src="img/kunjungan-industri.jpeg" alt="Seminar 3" onerror="this.style.display='none'">
+                <figcaption>Kunjungan Industri Teknik Sipil</figcaption>
+            </figure>
+            <figure>
+                <img src="img/saresahan.jpg" alt="Seminar 4" onerror="this.style.display='none'">
+                <figcaption>Saresahan Arsitektur</figcaption>
+            </figure>
+            <figure>
+                <img src="img/infest.jpeg" alt="Seminar 5" onerror="this.style.display='none'">
+                <figcaption>Informatics Festival</figcaption>
+            </figure>
+            <figure>
+                <img src="img/Mechanical.jpg" alt="Seminar 6" onerror="this.style.display='none'">
+                <figcaption>Mechanical Festival</figcaption>
+            </figure>
+            <figure>
+                <img src="img/talkshow arsitek.jpeg" alt="Seminar 7" onerror="this.style.display='none'">
+                <figcaption>Talkshow Arsitektur</figcaption>
+            </figure>
+            </div>
+            <button type="button" class="gal-nav gal-next" aria-label="Poster berikutnya">&#8250;</button>
+        </div>
+    </section>
+
+    <section id="pendaftaran" class="section daftar">
+        <p class="sec-label">PENDAFTARAN</p>
+        <h2 class="sec-title">Form Pendaftaran</h2>
+        <p class="sec-sub">Isi data di bawah ini untuk mendaftar seminar. Kalau kamu menekan tombol "Daftar Sekarang" pada sebuah seminar, pilihan seminarnya terisi otomatis.</p>
+
+        <form class="daftar-form" id="form-daftar" novalidate>
+            <div class="baris">
+                <div class="kolom">
+                    <label for="daftar-nama">Nama Lengkap</label>
+                    <input type="text" id="daftar-nama" name="nama" placeholder="Nama lengkap" maxlength="50" autocomplete="name">
+                    <div class="err" data-for="nama"></div>
+                </div>
+                <div class="kolom">
+                    <label for="daftar-email">Email</label>
+                    <input type="email" id="daftar-email" name="email" placeholder="nama@email.com" maxlength="50" autocomplete="email">
+                    <div class="err" data-for="email"></div>
+                </div>
+            </div>
+            <div class="baris">
+                <div class="kolom">
+                    <label for="daftar-telp">Nomor Telepon / WhatsApp</label>
+                    <input type="tel" id="daftar-telp" name="telp" placeholder="081234567890" maxlength="15" autocomplete="tel">
+                    <div class="err" data-for="telp"></div>
+                </div>
+                <div class="kolom">
+                    <label for="daftar-prodi">Program Studi</label>
+                    <select id="daftar-prodi" name="prodi"></select>
+                    <div class="err" data-for="prodi"></div>
+                </div>
+            </div>
+            <div class="kolom">
+                <label for="daftar-seminar">Seminar yang Dipilih</label>
+                <select id="daftar-seminar" name="seminar"></select>
+                <div class="err" data-for="seminar"></div>
+                <div class="ringkas" id="seminar-ringkas" hidden></div>
+            </div>
+            <button type="submit" class="btn">Daftar Sekarang</button>
+            <div class="daftar-info" id="daftar-info" role="status" hidden></div>
+        </form>
+    </section>
+
+    <section id="kontak" class="section kontak">
+        <p class="sec-label">HUBUNGI KAMI</p>
+        <h2 class="sec-title">Kontak</h2>
+        <p class="sec-sub">Ada pertanyaan soal jadwal atau pendaftaran seminar? Hubungi kami lewat kontak di bawah ini.</p>
+
+        <div class="kontak-row">
+            <div class="kontak-info">
+                <div class="item">
+                    <span>ALAMAT</span>
+                    <p>Universitas PGRI Semarang<br>Jl.Sidodadi No.19</p>
+                </div>
+                <div class="item">
+                    <span>EMAIL</span>
+                    <p>Mawarrae@gmail.com</p>
+                </div>
+                <div class="item">
+                    <span>TELEPON / WHATSAPP</span>
+                    <p>0898-9999-0000</p>
+                </div>
+                <div class="item">
+                    <span>JAM LAYANAN</span>
+                    <p>Senin - Jumat, 08.00 - 16.00 WIB</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer">
+        <p>&copy; 2026 Sistem Seminar </p>
+    </footer>
+
+    
+    <div class="lightbox" id="lightbox" hidden>
+        <button type="button" class="lb-tutup" aria-label="Tutup">&times;</button>
+        <img src="" alt="">
+        <p></p>
+    </div>
+
+    <script src="javascript/landing.js"></script>
+    <script src="javascript/pendaftaran.js"></script>
+    <script src="javascript/galeri.js"></script>
+</body>
+</html>
